@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/pulkit18code/DSA/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/pulkit18code/DSA/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/pulkit18code/DSA/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/pulkit18code/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pulkit18code/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/pulkit18code/DSA/tree/master/0118-pascals-triangle) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/pulkit18code/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/pulkit18code/DSA/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/pulkit18code/DSA/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/pulkit18code/DSA/tree/master/0191-number-of-1-bits) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/pulkit18code/DSA/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/pulkit18code/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pulkit18code/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/pulkit18code/DSA/tree/master/0509-fibonacci-number) |
