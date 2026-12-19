@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/pulkit18code/DSA/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/pulkit18code/DSA/tree/master/0704-binary-search) |
 | [1480-running-sum-of-1d-array](https://github.com/pulkit18code/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/pulkit18code/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/pulkit18code/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/pulkit18code/DSA/tree/master/0412-fizz-buzz) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/pulkit18code/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Number Theory
 |  |
 | ------- |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/pulkit18code/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pulkit18code/DSA/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/pulkit18code/DSA/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/pulkit18code/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Prefix Sum
 |  |
 | ------- |
