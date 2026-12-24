@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/pulkit18code/DSA/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/pulkit18code/DSA/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/pulkit18code/DSA/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/pulkit18code/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/pulkit18code/DSA/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/pulkit18code/DSA/tree/master/0075-sort-colors) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/pulkit18code/DSA/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/pulkit18code/DSA/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/pulkit18code/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/pulkit18code/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/pulkit18code/DSA/tree/master/0258-add-digits) |
@@ -147,5 +149,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/pulkit18code/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/pulkit18code/DSA/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
